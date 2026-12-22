@@ -74,6 +74,8 @@ Beda antar-ras terutama ada pada tubuh: organ penghantar mana, pendengaran, dan 
 
 ## Hubungan politik
 
+Sistem pemerintahan, suksesi, hukum penyihir, dan faksi tiap wilayah ada di [Politik Elvaris](politik-elvaris.md).
+
 | Pihak | Hubungan | Sumber gesekan |
 | --- | --- | --- |
 | Drosmar dan Aldrein | Gencatan senjata yang rapuh | Sumur mana di Padang Oshka |

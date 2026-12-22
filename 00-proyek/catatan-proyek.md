@@ -20,11 +20,12 @@ Ia lahir kembali di desa sebagai anak seorang mage dan pendekar pedang. Ingatann
 **Berkas lain di proyek ini**
 
 1. [Dunia Elvaris](../01-dunia/dunia-elvaris.md)
-2. [Peta Benua Elvaris](../01-dunia/peta-benua-elvaris.png)
-3. [Klasifikasi Sihir](../02-sihir/klasifikasi-sihir.md)
-4. [Grimoire Elvaris](../02-sihir/grimoire-elvaris.md)
-5. [Mana Field Theory](../02-sihir/mana-field-theory-en.pdf), paper landasan sihir
-6. [Aturan folder cerita](../03-cerita/README.md)
+2. [Politik Elvaris](../01-dunia/politik-elvaris.md)
+3. [Peta Benua Elvaris](../01-dunia/peta-benua-elvaris.png)
+4. [Klasifikasi Sihir](../02-sihir/klasifikasi-sihir.md)
+5. [Grimoire Elvaris](../02-sihir/grimoire-elvaris.md)
+6. [Mana Field Theory](../02-sihir/mana-field-theory-en.pdf), paper landasan sihir
+7. [Aturan folder cerita](../03-cerita/README.md)
 
 ## Karakter
 
