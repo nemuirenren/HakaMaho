@@ -11,7 +11,8 @@
 Ia lahir kembali di desa sebagai anak seorang mage dan pendekar pedang. Ingatannya pulih penuh pada umur 5 tahun, lalu ia meneliti sihir selama 10 tahun. Cerita dibuka setelah papernya selesai, saat ia bertekad berlatih dengan serius.
 
 - **Format:** light novel bergaya Jepang, reinkarnasi isekai
-- **Nada:** serius, tanpa romance, tetap ada heroine, teman, dan keluarga
+- **Genre tambahan:** psychological
+- **Nada:** awalnya hangat dan menyenangkan, lalu berbalik menjadi psychological setelah tragedi di akhir Volume 1; tanpa romance, tetap ada heroine, teman, dan keluarga
 - **Unsur:** sains dan politik
 - **Sudut pandang:** orang pertama
 - **Panjang section:** sepanjang mungkin
@@ -52,6 +53,33 @@ Usulan yang belum dikonfirmasi: Baldo mantan pengawal keluarga Rosvalde, dan sua
 - Guild petualang adalah satu jaringan lintas negara; rank F sampai S; sebutan profesi orang adalah Job.
 - Hewan sihir ada, tetapi langka dan bukan monster ala game.
 
+## Volume 1
+
+**Sudah diputuskan**
+
+- Terdiri dari 5 chapter.
+- Berakhir tragis. Tragedi ini memaksa Lieven, yang tadinya berlatih tanpa dikejar waktu, untuk benar-benar serius menjadi kuat.
+- Perubahan genrenya tajam, dengan acuan rasa Steins;Gate episode 12: hari-hari yang hangat mendadak runtuh, lalu momen santai sebelumnya terasa berbeda.
+
+**Arah sementara (masih bisa diubah)**
+
+Pemicunya rahasia Lieven sendiri. Ia mengajari Verena satu trik nada agar tidak demam saat merapal. Kabarnya sampai ke Drosmar, yang mengira Verena penemunya. Saat serangan datang, Lieven bisa menghentikannya, tetapi ragu beberapa detik karena takut rahasianya terbongkar. Baldo tewas dan Verena dibawa hidup-hidup.
+
+| Chapter | Judul kerja | Isi |
+| --- | --- | --- |
+| 1 | Hari tanpa tenggat | Latihan pedang dan canda dengan Verena; hangat dan lucu |
+| 2 | Petualang pemula | Daftar guild, kontrak pertama, Lieven mengajarkan trik itu |
+| 3 | Puncak bahagia | Verena berhasil; detektor kawat menangkap sinyal sihir dari seberang sungai, tetapi diabaikan |
+| 4 | Retakan | Orang asing menanyakan gadis yang tidak pernah demam; Lieven yakin semua masih terkendali |
+| 5 | Runtuh | Serangan di malam perayaan |
+
+**Unsur psikologis**
+
+- Kebiasaan menghitung yang awalnya jadi candaan berubah jadi obsesi pada detik-detik ia diam.
+- Kematian lamanya berbalik: dulu ia dibunuh karena rahasia, sekarang orang lain yang membayar.
+- Ilze melihat keraguannya dan bertanya, “Tadi kenapa kamu diam?”
+- Penutup: Lieven membuka kembali papernya, yang ia sumpah tidak dipakai untuk perang, lalu mulai menulis bab baru.
+
 ## Cara kerja penulisan
 
 - Semua dokumen dibuat dalam format markdown (.md). Paper Mana Field Theory tetap PDF.
@@ -62,7 +90,9 @@ Usulan yang belum dikonfirmasi: Baldo mantan pengawal keluarga Rosvalde, dan sua
 
 ## Belum diputuskan
 
-- [ ] Konflik utama Volume 1. Usulan: penyelidik gereja, lalu perang perbatasan.
+- [ ] Detail Volume 1: arah sementara di atas, termasuk siapa korban dan siapa penyerangnya.
+- [ ] Peran penyelidik gereja. Usulan lama: lawan politik utama di Volume 1.
+- [ ] Job Lieven. Usulan: Swordsman, supaya kapasitasnya tidak tercatat.
 - [ ] Nama wilayah Ithrel, Khardun, dan Oshka: dipertahankan atau diganti.
 - [ ] Nama dunia, kerajaan, dan desa (Elvaris, Aldrein, Lindel) sudah dipakai, tetapi masih bisa diubah.
 - [ ] Kemungkinan adanya reinkarnator lain yang bisa membaca bahasa Inggris.

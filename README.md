@@ -3,7 +3,7 @@
 **Reincarnated in Another World, I’ll Take the Truth of Magic to My Grave**
 異世界に転生した物理学者は、魔法の真理を墓まで持っていく
 
-Light novel isekai. Saat ini masih tahap world building; ceritanya belum mulai ditulis.
+Light novel isekai dengan unsur psychological. Saat ini masih tahap world building; ceritanya belum mulai ditulis.
 
 ## Struktur
 
