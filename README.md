@@ -10,7 +10,7 @@ Light novel isekai. Saat ini masih tahap world building; ceritanya belum mulai d
 ```
 HakaMaho/
 ├── 00-proyek/    catatan proyek: premis, karakter, aturan, hal yang belum diputuskan
-├── 01-dunia/     dunia Elvaris, politik, dan peta
+├── 01-dunia/     dunia Elvaris, politik, guild, dan peta
 ├── 02-sihir/     klasifikasi sihir, grimoire, paper Mana Field Theory
 ├── 03-cerita/    naskah novel (per volume, chapter, section)
 └── alat/         skrip pembantu (pembuat peta)
@@ -21,6 +21,7 @@ HakaMaho/
 - [Catatan Proyek](00-proyek/catatan-proyek.md)
 - [Dunia Elvaris](01-dunia/dunia-elvaris.md)
 - [Politik Elvaris](01-dunia/politik-elvaris.md)
+- [Guild dan Job](01-dunia/guild-dan-job.md)
 - [Peta Benua Elvaris](01-dunia/peta-benua-elvaris.png)
 - [Klasifikasi Sihir](02-sihir/klasifikasi-sihir.md)
 - [Grimoire Elvaris](02-sihir/grimoire-elvaris.md)

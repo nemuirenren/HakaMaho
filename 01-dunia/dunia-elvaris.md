@@ -74,7 +74,7 @@ Beda antar-ras terutama ada pada tubuh: organ penghantar mana, pendengaran, dan 
 
 ## Hubungan politik
 
-Sistem pemerintahan, suksesi, hukum penyihir, dan faksi tiap wilayah ada di [Politik Elvaris](politik-elvaris.md).
+Sistem pemerintahan, suksesi, hukum penyihir, dan faksi tiap wilayah ada di [Politik Elvaris](politik-elvaris.md). Guild petualang dan Job ada di [Guild dan Job](guild-dan-job.md).
 
 | Pihak | Hubungan | Sumber gesekan |
 | --- | --- | --- |

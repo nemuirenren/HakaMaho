@@ -21,11 +21,12 @@ Ia lahir kembali di desa sebagai anak seorang mage dan pendekar pedang. Ingatann
 
 1. [Dunia Elvaris](../01-dunia/dunia-elvaris.md)
 2. [Politik Elvaris](../01-dunia/politik-elvaris.md)
-3. [Peta Benua Elvaris](../01-dunia/peta-benua-elvaris.png)
-4. [Klasifikasi Sihir](../02-sihir/klasifikasi-sihir.md)
-5. [Grimoire Elvaris](../02-sihir/grimoire-elvaris.md)
-6. [Mana Field Theory](../02-sihir/mana-field-theory-en.pdf), paper landasan sihir
-7. [Aturan folder cerita](../03-cerita/README.md)
+3. [Guild dan Job](../01-dunia/guild-dan-job.md)
+4. [Peta Benua Elvaris](../01-dunia/peta-benua-elvaris.png)
+5. [Klasifikasi Sihir](../02-sihir/klasifikasi-sihir.md)
+6. [Grimoire Elvaris](../02-sihir/grimoire-elvaris.md)
+7. [Mana Field Theory](../02-sihir/mana-field-theory-en.pdf), paper landasan sihir
+8. [Aturan folder cerita](../03-cerita/README.md)
 
 ## Karakter
 
@@ -48,6 +49,8 @@ Usulan yang belum dikonfirmasi: Baldo mantan pengawal keluarga Rosvalde, dan sua
 - Sihir bisa muncul di balik tembok, tetapi belum ada yang menyadarinya.
 - Paduan suara sefase adalah rahasia tingkat strategis.
 - Ras: Human, Elf, Dwarf, Beastman, dan Demon (Mazoku).
+- Guild petualang adalah satu jaringan lintas negara; rank F sampai S; sebutan profesi orang adalah Job.
+- Hewan sihir ada, tetapi langka dan bukan monster ala game.
 
 ## Cara kerja penulisan
 
@@ -60,7 +63,6 @@ Usulan yang belum dikonfirmasi: Baldo mantan pengawal keluarga Rosvalde, dan sua
 ## Belum diputuskan
 
 - [ ] Konflik utama Volume 1. Usulan: penyelidik gereja, lalu perang perbatasan.
-- [ ] Ada tidaknya hewan sihir. Usulan: ada, tetapi langka dan bukan monster ala game.
 - [ ] Nama wilayah Ithrel, Khardun, dan Oshka: dipertahankan atau diganti.
 - [ ] Nama dunia, kerajaan, dan desa (Elvaris, Aldrein, Lindel) sudah dipakai, tetapi masih bisa diubah.
 - [ ] Kemungkinan adanya reinkarnator lain yang bisa membaca bahasa Inggris.
