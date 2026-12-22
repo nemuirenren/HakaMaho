@@ -3,7 +3,7 @@
 **Reincarnated in Another World, I’ll Take the Truth of Magic to My Grave**
 異世界に転生した物理学者は、魔法の真理を墓まで持っていく
 
-Light novel isekai dengan unsur psychological. Saat ini masih tahap world building; ceritanya belum mulai ditulis.
+Light novel isekai dengan unsur psychological. World building masih berjalan; Prolog Volume 1 sudah ditulis.
 
 ## Struktur
 
@@ -26,4 +26,5 @@ HakaMaho/
 - [Klasifikasi Sihir](02-sihir/klasifikasi-sihir.md)
 - [Grimoire Elvaris](02-sihir/grimoire-elvaris.md)
 - [Mana Field Theory](02-sihir/mana-field-theory-en.pdf)
+- [Volume 1: Prolog](03-cerita/volume-01/prolog.md)
 - [Aturan folder cerita](03-cerita/README.md)

@@ -1,6 +1,10 @@
 # Cerita
 
-Naskah novel disimpan di sini. Belum ada bagian yang ditulis.
+Naskah novel disimpan di sini.
+
+## Sudah ditulis
+
+- Volume 1: [Prolog](volume-01/prolog.md)
 
 ## Struktur
 
