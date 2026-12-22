@@ -3,14 +3,25 @@
 **Reincarnated in Another World, I’ll Take the Truth of Magic to My Grave**
 異世界に転生した物理学者は、魔法の真理を墓まで持っていく
 
-Bahan light novel isekai: catatan proyek dan world building. Ceritanya belum mulai ditulis.
+Light novel isekai. Saat ini masih tahap world building; ceritanya belum mulai ditulis.
 
-## Isi
+## Struktur
 
-- [Catatan Proyek](<00 Catatan Proyek.md>)
-- [Klasifikasi Sihir](<01 Klasifikasi Sihir.md>)
-- [Dunia Elvaris](<02 Dunia Elvaris.md>)
-- [Grimoire Elvaris](<03 Grimoire Elvaris.md>)
-- [Peta Benua Elvaris](<Peta Benua Elvaris.png>)
-- [Mana Field Theory](<Mana Field Theory EN.pdf>)
-- [alat/peta.py](alat/peta.py): skrip pembuat peta
+```
+HakaMaho/
+├── 00-proyek/    catatan proyek: premis, karakter, aturan, hal yang belum diputuskan
+├── 01-dunia/     dunia Elvaris dan petanya
+├── 02-sihir/     klasifikasi sihir, grimoire, paper Mana Field Theory
+├── 03-cerita/    naskah novel (per volume, chapter, section)
+└── alat/         skrip pembantu (pembuat peta)
+```
+
+## Daftar isi
+
+- [Catatan Proyek](00-proyek/catatan-proyek.md)
+- [Dunia Elvaris](01-dunia/dunia-elvaris.md)
+- [Peta Benua Elvaris](01-dunia/peta-benua-elvaris.png)
+- [Klasifikasi Sihir](02-sihir/klasifikasi-sihir.md)
+- [Grimoire Elvaris](02-sihir/grimoire-elvaris.md)
+- [Mana Field Theory](02-sihir/mana-field-theory-en.pdf)
+- [Aturan folder cerita](03-cerita/README.md)

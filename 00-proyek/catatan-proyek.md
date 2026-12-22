@@ -19,11 +19,12 @@ Ia lahir kembali di desa sebagai anak seorang mage dan pendekar pedang. Ingatann
 
 **Berkas lain di proyek ini**
 
-1. [Klasifikasi Sihir](<01 Klasifikasi Sihir.md>)
-2. [Dunia Elvaris](<02 Dunia Elvaris.md>)
-3. [Grimoire Elvaris](<03 Grimoire Elvaris.md>)
-4. [Peta Benua Elvaris](<Peta Benua Elvaris.png>)
-5. [Mana Field Theory](<Mana Field Theory EN.pdf>), paper landasan sihir
+1. [Dunia Elvaris](../01-dunia/dunia-elvaris.md)
+2. [Peta Benua Elvaris](../01-dunia/peta-benua-elvaris.png)
+3. [Klasifikasi Sihir](../02-sihir/klasifikasi-sihir.md)
+4. [Grimoire Elvaris](../02-sihir/grimoire-elvaris.md)
+5. [Mana Field Theory](../02-sihir/mana-field-theory-en.pdf), paper landasan sihir
+6. [Aturan folder cerita](../03-cerita/README.md)
 
 ## Karakter
 
@@ -50,6 +51,7 @@ Usulan yang belum dikonfirmasi: Baldo mantan pengawal keluarga Rosvalde, dan sua
 ## Cara kerja penulisan
 
 - Semua dokumen dibuat dalam format markdown (.md). Paper Mana Field Theory tetap PDF.
+- Naskah cerita disimpan di folder `03-cerita`, satu file per section.
 - Cerita ditulis bertahap, hanya atas instruksi penulis.
 - Setiap instruksi mengerjakan bagian yang diminta saja. Contoh: “lanjut ke chapter 1 section 2” berarti berhenti di akhir section 2.
 - Cerita belum mulai ditulis; tahap sekarang masih world building.

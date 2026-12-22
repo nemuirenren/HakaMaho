@@ -1,3 +1,4 @@
+import os
 import math, random
 import numpy as np, cv2
 import cairocffi as cairo
@@ -312,5 +313,5 @@ draw_label("400 km", sx+250, sy+36, 23, False, False, 0, (35,50,56), None, 0, "m
 c.rectangle(12,12,W-24,H-24); rgb(70,52,34); c.set_line_width(6); c.stroke()
 c.rectangle(24,24,W-48,H-48); c.set_line_width(1.5); c.stroke()
 surf.flush()
-cv2.imwrite("Peta Benua Elvaris.png", buf[..., :3])
+cv2.imwrite(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "01-dunia", "peta-benua-elvaris.png"), buf[..., :3])
 print("ok")

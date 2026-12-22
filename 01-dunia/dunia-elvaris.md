@@ -4,7 +4,7 @@ Satu benua, enam negara, dua bangsa tanpa negara, dan lima ras. Semua nama dan r
 
 ## Peta
 
-![Peta Benua Elvaris](<Peta Benua Elvaris.png>)
+![Peta Benua Elvaris](peta-benua-elvaris.png)
 
 Lindel hanya dipisahkan Sungai Rhessa dan Padang Oshka dari Kekaisaran Drosmar. Nama sungai, laut, kota tambahan, dan skala jarak masih usulan.
 
