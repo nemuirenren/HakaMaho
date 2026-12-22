@@ -86,7 +86,7 @@ Pemicunya rahasia Lieven sendiri. Ia mengajari Verena satu trik nada agar tidak 
 - Naskah cerita disimpan di folder `03-cerita`, satu file per section.
 - Cerita ditulis bertahap, hanya atas instruksi penulis.
 - Setiap instruksi mengerjakan bagian yang diminta saja. Contoh: “lanjut ke chapter 1 section 2” berarti berhenti di akhir section 2.
-- Sudah ditulis: [Prolog Volume 1](../03-cerita/volume-01/prolog.md). Juga [Chapter 1 Section 1](../03-cerita/volume-01/chapter-01/section-01.md). Berikutnya menunggu instruksi.
+- Sudah ditulis: [Prolog Volume 1](../03-cerita/volume-01/prolog.md). Juga [Chapter 1 Section 1](../03-cerita/volume-01/chapter-01/section-01.md). Juga [Section 2](../03-cerita/volume-01/chapter-01/section-02.md). Berikutnya menunggu instruksi.
 
 ## Belum diputuskan
 

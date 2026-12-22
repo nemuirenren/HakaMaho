@@ -5,7 +5,7 @@ Naskah novel disimpan di sini.
 ## Sudah ditulis
 
 - Volume 1: [Prolog](volume-01/prolog.md)
-- Volume 1, Chapter 1: [Section 1](volume-01/chapter-01/section-01.md)
+- Volume 1, Chapter 1: [Section 1](volume-01/chapter-01/section-01.md), [Section 2](volume-01/chapter-01/section-02.md)
 
 ## Struktur
 
